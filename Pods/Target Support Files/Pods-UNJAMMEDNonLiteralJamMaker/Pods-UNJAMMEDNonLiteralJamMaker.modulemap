@@ -1,0 +1,6 @@
+framework module Pods_UNJAMMEDNonLiteralJamMaker {
+  umbrella header "Pods-UNJAMMEDNonLiteralJamMaker-umbrella.h"
+
+  export *
+  module * { export * }
+}
